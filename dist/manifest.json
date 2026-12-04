@@ -1,0 +1,36 @@
+{
+  "patch_version": "1.0.1",
+  "game_version": "0.9.1193-pt.0",
+  "steam_app_id": "3121590",
+  "github_repo": "sanmumu-325/soct-zh-patch",
+  "github_branch": "main",
+  "proxy_prefixes": [
+    "https://ghfast.top/",
+    "https://gh-proxy.com/"
+  ],
+  "supported_pak_sha256": [
+    "dfc58edac25d50a76754865d8ce35ffd2a0c9ef36d2533bac9e55c3b4a405803"
+  ],
+  "modules": [
+    {
+      "id": "localize",
+      "name": "核心汉化词典 (Layer 1)",
+      "prefix": "ChromaTower_10_Loc_zhCN_P",
+      "required": true
+    },
+    {
+      "id": "layer2",
+      "name": "加载界面与配置覆盖 (Layer 2)",
+      "prefix": "ChromaTower_15_Layer2_zhCN_P",
+      "required": true
+    },
+    {
+      "id": "fonts",
+      "name": "思源中文字体包 (Serif + Sans)",
+      "prefix": "ChromaTower_20_Fonts_zhCN_P",
+      "required": false
+    }
+  ],
+  "ascii_zip_name": "soct-zh-patch-v1.0.1.zip",
+  "ascii_zip_sha256": "9f95554703dcba691c6ebe5f729cd1400f9696f87e8b7e519d2316da9ef9be5d"
+}
