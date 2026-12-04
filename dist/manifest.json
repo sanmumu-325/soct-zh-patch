@@ -5,8 +5,10 @@
   "github_repo": "sanmumu-325/soct-zh-patch",
   "github_branch": "main",
   "proxy_prefixes": [
-    "https://gh-proxy.com/",
-    "https://ghfast.top/"
+    "https://edgeone.gh-proxy.com/",
+    "https://gh-proxy.org/",
+    "https://cdn.gh-proxy.com/",
+    "https://gh-proxy.com/"
   ],
   "supported_pak_sha256": [
     "dfc58edac25d50a76754865d8ce35ffd2a0c9ef36d2533bac9e55c3b4a405803"
@@ -32,5 +34,5 @@
     }
   ],
   "ascii_zip_name": "soct-zh-patch-v1.0.1.zip",
-  "ascii_zip_sha256": "6f9125146c6971995cdd4d7e4ff77a0df3f3d0a38229ca1a631ed513e773770b"
+  "ascii_zip_sha256": "3959a24cc5ca71c65f1d5746842aa6c2e2ad4068ccaef1c6562f0888ca891635"
 }
