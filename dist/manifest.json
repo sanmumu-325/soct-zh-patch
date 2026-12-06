@@ -1,6 +1,6 @@
 {
-  "patch_version": "1.0.1",
-  "game_version": "0.9.1193-pt.0",
+  "patch_version": "1.0.2",
+  "game_version": "0.9.1233-pt.0",
   "steam_app_id": "3121590",
   "github_repo": "sanmumu-325/soct-zh-patch",
   "github_branch": "main",
@@ -11,19 +11,17 @@
     "https://gh-proxy.com/"
   ],
   "supported_pak_sha256": [
-    "dfc58edac25d50a76754865d8ce35ffd2a0c9ef36d2533bac9e55c3b4a405803"
+    "dfc58edac25d50a76754865d8ce35ffd2a0c9ef36d2533bac9e55c3b4a405803",
+    "553db29cb50c9190a65107c6bf85b2c6fad1afd75cc5a1d9e1ff645559dc65d3"
+  ],
+  "obsolete_prefixes": [
+    "ChromaTower_15_Layer2_zhCN_P"
   ],
   "modules": [
     {
       "id": "localize",
-      "name": "核心汉化词典 (Layer 1)",
+      "name": "核心汉化词典 (100%全文本 + 加载页)",
       "prefix": "ChromaTower_10_Loc_zhCN_P",
-      "required": true
-    },
-    {
-      "id": "layer2",
-      "name": "加载界面与配置覆盖 (Layer 2)",
-      "prefix": "ChromaTower_15_Layer2_zhCN_P",
       "required": true
     },
     {
@@ -33,6 +31,6 @@
       "required": false
     }
   ],
-  "ascii_zip_name": "soct-zh-patch-v1.0.1.zip",
-  "ascii_zip_sha256": "3959a24cc5ca71c65f1d5746842aa6c2e2ad4068ccaef1c6562f0888ca891635"
+  "ascii_zip_name": "soct-zh-patch-v1.0.2.zip",
+  "ascii_zip_sha256": "a7d361a96cac90b46aa3b83005dca939e85ef3e556b018c8ed6a87282ffa950a"
 }
